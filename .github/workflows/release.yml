@@ -101,7 +101,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NOTES: |
-            A test version of **Kirby's Return to Dreamland** (Wii) for PC. Plays from the title screen into the first stage of Cookie Country. Expect bugs.
+            **Kirby's Return to Dreamland** (Wii) for PC. This is still a **release candidate (RC)**: you may run into bugs. Please report any problem in [Issues](https://github.com/mpolizel/KRtDWiiRecomp/issues), with what happened, where in the game, your graphics card and the log (how to find it is in the README).
 
             Nothing of the game comes with it: it is built on your PC from your own copy (SUKE01), about 15 minutes the first time. How to play it is in the README.
 
